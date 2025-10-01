@@ -531,6 +531,11 @@ void task5() {
 ```
 
 ## 6. Результат выполненной работы.
+![](https://github.com/artbutilkin/Lab-work-2/blob/main/Pasted%20image%2020251001100536.png)
+![](https://github.com/artbutilkin/Lab-work-2/blob/main/Pasted%20image%2020251001100552.png)
+![](https://github.com/artbutilkin/Lab-work-2/blob/main/Pasted%20image%2020251001100556.png)
+
+
 
 
 ## 7. Данные о студенте.
